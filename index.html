@@ -163,6 +163,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 :root[data-d="2"] .tagline{color:var(--soft);font-weight:600}
 :root[data-d="2"] .motif{color:var(--title)}
 .madre{font-family:"Pinyon Script","Snell Roundhand",cursive;font-size:clamp(36px,10.5vw,46px);line-height:1.15;color:var(--title);font-weight:400}
+:root[data-d="2"] .text{font-size:22px;line-height:1.5}
+:root[data-d="2"] .small{font-size:20px}
+:root[data-d="2"] .kicker{font-size:14px}
+#bienvenidos .title{font-size:clamp(60px,17vw,80px)}
+#bienvenidos .text:not(.small){font-size:24px}
 /* Barra de vista previa: elegir diseño y editar */
 .prev{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(30,28,26,.86);backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.3);font-family:system-ui,sans-serif;max-width:calc(100% - 24px);overflow-x:auto}
 .prev button,.prev a{flex:none;border:0;border-radius:999px;padding:9px 13px;background:transparent;color:#eee;font:600 13px/1 system-ui,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
@@ -215,12 +220,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <section class="sec" id="bienvenidos">
   <p class="motif"><span>Mis</span><b>XV</b><span>Años</span></p>
   <h2 class="title">Bienvenidos</h2>
-  <p class="text">Hoy cierro un capítulo lleno de sueños de niña y abro una nueva página de mi vida. Quince años de risas, aprendizajes y recuerdos que guardo en el corazón.</p>
-  <p class="text">Quiero que seas parte de esta noche tan especial y que celebremos juntos el comienzo de esta nueva etapa.</p>
+  <p class="text">Hoy celebro mis quince años y el comienzo de una nueva etapa.</p>
+  <p class="text">Quiero compartir contigo esta noche tan especial.</p>
   <svg class="orn" viewBox="0 0 150 14" aria-hidden="true"><path d="M2 7h56M92 7h56" stroke="currentColor" fill="none"/><path d="M75 1l6 6-6 6-6-6z" fill="currentColor"/><circle cx="62" cy="7" r="2" fill="currentColor"/><circle cx="88" cy="7" r="2" fill="currentColor"/></svg>
-  <p class="kicker">Con la bendición de Dios y el amor de mi madre</p>
+  <p class="kicker">Con el amor de mi madre</p>
   <p class="madre">Emeric Díaz Lozano</p>
-  <p class="text small">tenemos el honor de invitarte a celebrar mis quince años.</p>
+  <p class="text small">te invitamos a celebrar mis XV años.</p>
   <p class="sign">Dayana</p>
 </section>
 
